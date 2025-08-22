@@ -2,12 +2,11 @@ import 'package:flutter_dotenv/flutter_dotenv.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 class SupabaseConfig {
-  static const String supabaseUrl = "SUPABASE_URL";
-  static const String supabaseAnonKey = "SUPABASE_ANON_KEY";
+  static String supabaseUrl = dotenv.get('SUPABASE_URL');
+  static String supabaseAnonKey = dotenv.get('SUPABASE_KEY');
 
   static Future<void> initialize() async {
-    await Supabase.initialize(
-        url: dotenv.get('SUPABASE_URL'), anonKey: dotenv.get('SUPABASE_KEY'));
+    await Supabase.initialize(url: supabaseUrl, anonKey: supabaseAnonKey);
   }
 
   static SupabaseClient get client => Supabase.instance.client;
