@@ -1,0 +1,29 @@
+name: authnest
+description: "Simple Authentication with Supabase"
+publish_to: "none"
+version: 1.0.0
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.3.0
+  supabase_flutter: ^2.9.1
+  shared_preferences: ^2.5.3
+  flutter_riverpod: ^2.6.1
+  flutter_dotenv: ^6.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints:
+
+flutter:
+  uses-material-design: true
+  assets:
+    - .env
+
+
